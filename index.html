@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Плазменное напыление и восстановление деталей в Екатеринбурге | Плазма Динамика</title>
+    <meta name="description" content="Напыление деталей в Екатеринбурге. Нанесение износостойких, антифрикционных, термобарьерных, жаростойких, коррозионностойких, электроизоляционных покрытий.">
+    <link rel="icon" href="assets/lmao.svg" type="image/x-icon">
+    <link rel="stylesheet" href="styles/reset.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/hero.css">
+    <link rel="stylesheet" href="styles/about.css">
+    <link rel="stylesheet" href="styles/methods.css">
+    <link rel="stylesheet" href="styles/contacts.css">
+    <link rel="stylesheet" href="styles/footer.css">
+    <link rel="stylesheet" href="styles/videos.css">
+    <link rel="stylesheet" href="styles/companies.css">
+    <link rel="stylesheet" href="styles/price.css">
+    <link rel="stylesheet" href="styles/examples.css">
+    <link rel="stylesheet" href="styles/description.css">
+    <link rel="stylesheet" href="styles/services.css">
+    <link rel="stylesheet" href="styles/modals.css">
+    <link rel="stylesheet" href="styles/card.css">
+    <link rel="stylesheet" href="styles/adaptive.css">
+    <link rel="preload" href="assets/new_main.webp" as="image">
+    <link rel="preload" href="assets/new_main_reversed.webp" as="image">
+    <link rel="preload" href="assets/orange-circles.svg" as="image">
+</head>
+<body>
+<div class="modal-overlay" style="display: none" id="modal-overlay"></div>
+<div class="notification" id="notification">Заявка отправлена!</div>
+
+<div class="sidebar" id="sidebar">
+    <button class="sidebar-close-button" onclick="toggleSidebar()" type="button">
+        <img loading="lazy" src="assets/close.svg" alt="Закрыть меню">
+    </button>
+    <ul>
+        <li class="navigation-menu__item"><a class="navigation-menu__item-link" href="#about" onclick="toggleSidebar()">О нас</a></li>
+        <li class="navigation-menu__item"><a class="navigation-menu__item-link" href="#services" onclick="toggleSidebar()">Услуги</a></li>
+        <li class="navigation-menu__item"><a class="navigation-menu__item-link" href="#examples" onclick="toggleSidebar()">Примеры</a></li>
+        <li class="navigation-menu__item"><a class="navigation-menu__item-link" href="#contacts" onclick="toggleSidebar()">Контакты</a></li>
+    </ul>
+</div>
+
+<div class="modal-wear-resistant coating-modal" id="modal-wear-resistant" role="dialog" aria-modal="true" aria-labelledby="title-wear">
+    <button type="button" class="modal-x" data-close-modal aria-label="Закрыть">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14" stroke="#101010" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="modal-content">
+        <img class="modal-image" src="assets/image1.webp" alt="Износостойкое покрытие">
+        <div class="modal-right">
+            <div class="modal-right__content">
+                <h2 class="modal-title" id="title-wear">Износостойкое покрытие</h2>
+                <p class="modal-text">Карбидное покрытие WC/CoCr высокой твёрдости и плотности — замена гальваническому хромированию. Нет микротрещин, защита от гидроабразивного и коррозионного износа. Срок службы деталей увеличивается в 4–8 раз.</p>
+                <span class="list-title">Область применения</span>
+                <ul class="modal-list">
+                    <li>Гидроабразивный износ: рабочие колёса насосов</li>
+                    <li>Абразивный износ: детали, контактирующие с твёрдыми частицами</li>
+                    <li>Плунжеры насосов высокого давления и узлы уплотнений</li>
+                    <li>Восстановление посадочных мест валов и шеек</li>
+                </ul>
+            </div>
+            <a class="submit-btn" href="#contacts">Оставить заявку</a>
+            <button type="button" class="modal-close-btn" data-close-modal>Закрыть</button>
+        </div>
+    </div>
+</div>
+
+<div class="modal-thermal-barrier coating-modal" id="modal-thermal-barrier" role="dialog" aria-modal="true" aria-labelledby="title-thermal">
+    <button type="button" class="modal-x" data-close-modal aria-label="Закрыть">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14" stroke="#101010" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="modal-content">
+        <img class="modal-image" src="assets/image2.webp" alt="Термобарьерное покрытие">
+        <div class="modal-right">
+            <div class="modal-right__content">
+                <h2 class="modal-title" id="title-thermal">Термобарьерное покрытие</h2>
+                <p class="modal-text">Керамический слой (на основе ZrO₂ и оксидов) снижает тепловой поток к основному металлу. Покрытие работает как тепловой барьер: деталь сохраняет прочность при высоких температурах и термоциклах.</p>
+                <span class="list-title">Область применения</span>
+                <ul class="modal-list">
+                    <li>Фурмы доменных печей и горячие узлы металлургии</li>
+                    <li>Камеры сгорания, направляющие и жаровые трубы</li>
+                    <li>Детали, работающие при резких перепадах температур</li>
+                    <li>Защита подложки от перегрева и термоусталости</li>
+                </ul>
+            </div>
+            <a class="submit-btn" href="#contacts">Оставить заявку</a>
+            <button type="button" class="modal-close-btn" data-close-modal>Закрыть</button>
+        </div>
+    </div>
+</div>
+
+<div class="modal-antifriction coating-modal" id="modal-antifriction" role="dialog" aria-modal="true" aria-labelledby="title-anti">
+    <button type="button" class="modal-x" data-close-modal aria-label="Закрыть">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14" stroke="#101010" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="modal-content">
+        <img class="modal-image" src="assets/image3.webp" alt="Антифрикционное покрытие">
+        <div class="modal-right">
+            <div class="modal-right__content">
+                <h2 class="modal-title" id="title-anti">Антифрикционное покрытие</h2>
+                <p class="modal-text">Покрытия на основе бронзы и композитов снижают коэффициент трения в парах скольжения. Поверхность лучше держит смазку, меньше склонна к задирам и схватыванию.</p>
+                <span class="list-title">Область применения</span>
+                <ul class="modal-list">
+                    <li>Подшипники скольжения и втулки</li>
+                    <li>Направляющие и узлы машин с сухим или граничным трением</li>
+                    <li>Восстановление посадочных мест под подшипники</li>
+                    <li>Снижение износа ответных деталей</li>
+                </ul>
+            </div>
+            <a class="submit-btn" href="#contacts">Оставить заявку</a>
+            <button type="button" class="modal-close-btn" data-close-modal>Закрыть</button>
+        </div>
+    </div>
+</div>
+
+<div class="modal-heat-resistant coating-modal" id="modal-heat-resistant" role="dialog" aria-modal="true" aria-labelledby="title-heat">
+    <button type="button" class="modal-x" data-close-modal aria-label="Закрыть">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14" stroke="#101010" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="modal-content">
+        <img class="modal-image" src="assets/image4.webp" alt="Жаростойкое покрытие">
+        <div class="modal-right">
+            <div class="modal-right__content">
+                <h2 class="modal-title" id="title-heat">Жаростойкое покрытие</h2>
+                <p class="modal-text">Металлокерамические и оксидные слои защищают металл от окисления и разупрочнения при высоких температурах. Покрытие сохраняет адгезию и целостность в горячих средах.</p>
+                <span class="list-title">Область применения</span>
+                <ul class="modal-list">
+                    <li>Элементы печного и теплообменного оборудования</li>
+                    <li>Детали, работающие в зоне открытого пламени и раскалённых газов</li>
+                    <li>Композитные системы вместе с термобарьерным слоем</li>
+                    <li>Увеличение ресурса горячих узлов без замены детали</li>
+                </ul>
+            </div>
+            <a class="submit-btn" href="#contacts">Оставить заявку</a>
+            <button type="button" class="modal-close-btn" data-close-modal>Закрыть</button>
+        </div>
+    </div>
+</div>
+
+<div class="modal-corrosion-resistant coating-modal" id="modal-corrosion-resistant" role="dialog" aria-modal="true" aria-labelledby="title-corr">
+    <button type="button" class="modal-x" data-close-modal aria-label="Закрыть">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14" stroke="#101010" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="modal-content">
+        <img class="modal-image" src="assets/image5.webp" alt="Коррозионностойкое покрытие">
+        <div class="modal-right">
+            <div class="modal-right__content">
+                <h2 class="modal-title" id="title-corr">Коррозионностойкое покрытие</h2>
+                <p class="modal-text">Слои Zn, Al и WC/CoCr изолируют основной металл от влаги и агрессивных сред (H₂S, HCl, CO₂). Покрытие закрывает поверхность без сквозных микротрещин и замедляет коррозионный износ.</p>
+                <span class="list-title">Область применения</span>
+                <ul class="modal-list">
+                    <li>Изделия, контактирующие с водой и буровыми жидкостями</li>
+                    <li>Узлы в химически агрессивной среде</li>
+                    <li>Защита авиационных и машиностроительных деталей (Zn/Al)</li>
+                    <li>Восстановление поверхностей после коррозионного поражения</li>
+                </ul>
+            </div>
+            <a class="submit-btn" href="#contacts">Оставить заявку</a>
+            <button type="button" class="modal-close-btn" data-close-modal>Закрыть</button>
+        </div>
+    </div>
+</div>
+
+<div class="modal-electrically-conductive coating-modal" id="modal-electrically-conductive" role="dialog" aria-modal="true" aria-labelledby="title-el">
+    <button type="button" class="modal-x" data-close-modal aria-label="Закрыть">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14" stroke="#101010" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="modal-content">
+        <img class="modal-image" src="assets/image6.webp" alt="Электропроводящее покрытие">
+        <div class="modal-right">
+            <div class="modal-right__content">
+                <h2 class="modal-title" id="title-el">Электропроводящее покрытие</h2>
+                <p class="modal-text">Металлические слои на основе цинка и других проводников создают стабильный электрический контакт на поверхности. Покрытие используют там, где нужна проводимость при сохранении геометрии детали.</p>
+                <span class="list-title">Область применения</span>
+                <ul class="modal-list">
+                    <li>Zn-покрытие изоляторов для испытаний на пробой</li>
+                    <li>Контактные поверхности и экранирование</li>
+                    <li>Восстановление токоведущих участков</li>
+                    <li>Детали, где требуется сочетание проводимости и защиты поверхности</li>
+                </ul>
+            </div>
+            <a class="submit-btn" href="#contacts">Оставить заявку</a>
+            <button type="button" class="modal-close-btn" data-close-modal>Закрыть</button>
+        </div>
+    </div>
+</div>
+
+<header class="main-header">
+    <nav class="navigation">
+        <div class="navigation-logo-container">
+            <img loading="lazy" src="assets/plasma_dynamics_logo.svg" alt="Плазма Динамика" class="navigation-logo" id="header-logo">
+        </div>
+        <ul class="navigation-menu">
+            <li class="navigation-menu__item"><a class="navigation-menu__item-link" href="#about">О нас</a></li>
+            <li class="navigation-menu__item"><a class="navigation-menu__item-link" href="#services">Услуги</a></li>
+            <li class="navigation-menu__item"><a class="navigation-menu__item-link" href="#examples">Примеры</a></li>
+            <li class="navigation-menu__item"><a class="navigation-menu__item-link" href="#contacts">Контакты</a></li>
+        </ul>
+        <div class="navigation-button-container"></div>
+        <button class="navigation-menu__burger-button" onclick="toggleSidebar()" type="button">
+            <img loading="lazy" src="assets/menu.svg" alt="Меню" class="navigation-menu__burger">
+        </button>
+    </nav>
+</header>
+
+<main class="main" id="main">
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-card">
+                <div class="hero-row">
+                    <div class="hero-video-container">
+                        <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/new_main.webp">
+                            <source src="./video/hero.mp4" type="video/mp4">
+                            <source src="./video/hero.MOV" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="info-zone">
+                        <div class="city-button">
+                            <span class="city-button_text">Екатеринбург</span>
+                        </div>
+                        <div class="info-container">
+                            <h1 class="hero-header">Напыление деталей в Екатеринбурге</h1>
+                            <div class="orange-circles">
+                                <img loading="lazy" src="assets/orange-circles.svg" class="circles-img" alt="Декоративные круги">
+                            </div>
+                            <div class="hero-description-container">
+                                <p class="hero-description">
+                                    Наша компания предоставляет услуги по нанесению износостойких, антифрикционных, термобарьерных, жаростойких, коррозионностойких, электроизоляционных покрытий на поверхности деталей машин для производственных предприятий Урала. Мы гарантируем высокое качество работы и соблюдение всех стандартов и нормативов.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="wrap">
+                <div class="wrapper-super-el primary">
+                    <div class="wrapper_el"><img loading="lazy" src="assets/company-logo1.svg" alt="Машпром"></div>
+                    <div class="wrapper_el"><img loading="lazy" src="assets/company-logo2.svg" alt="Технодинамика Старт"></div>
+                    <div class="wrapper_el"><img loading="lazy" src="assets/ual.svg" alt="Уральские авиалинии"></div>
+                    <div class="wrapper_el"><img loading="lazy" src="assets/um.svg" alt="Уралмаш"></div>
+                    <div class="wrapper_el"><img loading="lazy" src="assets/atom.svg" alt="Атом"></div>
+                    <div class="wrapper_el"><img loading="lazy" src="assets/zavod9.svg" alt="Завод №9"></div>
+                </div>
+                <div class="wrapper-super-el secondary">
+                    <div class="wrapper_el"><img loading="lazy" src="assets/company-logo1.svg" alt="Машпром"></div>
+                    <div class="wrapper_el"><img loading="lazy" src="assets/company-logo2.svg" alt="Технодинамика Старт"></div>
+                    <div class="wrapper_el"><img loading="lazy" src="assets/ual.svg" alt="Уральские авиалинии"></div>
+                    <div class="wrapper_el"><img loading="lazy" src="assets/um.svg" alt="Уралмаш"></div>
+                    <div class="wrapper_el"><img loading="lazy" src="assets/atom.svg" alt="Атом"></div>
+                    <div class="wrapper_el"><img loading="lazy" src="assets/zavod9.svg" alt="Завод №9"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="methods" id="about">
+        <div class="container">
+            <div class="card">
+                <div class="card__header">
+                    <img loading="lazy" src="assets/point.svg" alt="Точка" class="card__header-point">
+                    <h2 class="card__header-header">Наши методы нанесения покрытий</h2>
+                </div>
+                <div class="method-cards-section">
+                    <div class="method-card">
+                        <picture>
+                            <source media="(min-width: 425px)" srcset="assets/shema_1.webp">
+                            <img src="assets/shema_1.webp" alt="Схема плазменного напыления" class="method-img" loading="lazy">
+                        </picture>
+                        <h3 class="method-name">Плазменное напыление</h3>
+                        <p class="method-description">
+                            Технология плазменного напыления — процесс, при котором напыляемый материал разогревается до жидкого состояния и переносится на обрабатываемую поверхность потоком плазмы с высокой температурой.
+                        </p>
+                    </div>
+                    <div class="method-card">
+                        <picture>
+                            <source media="(min-width: 425px)" srcset="assets/shema_2.webp">
+                            <img src="assets/shema_2.webp" alt="Схема высокоскоростного газопламенного напыления HVOF" class="method-img" loading="lazy">
+                        </picture>
+                        <h3 class="method-name">Высокоскоростное газопламенное напыление (HVOF)</h3>
+                        <p class="method-description">
+                            Технология HVOF (высокоскоростное газопламенное напыление) — присадочный материал подается к факелу пламени горелки, плавится и сжатым воздухом распыляется на поверхность, создавая покрытие с низкой пористостью и высокой адгезией.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="process" id="process">
+        <div class="container">
+            <div class="card">
+                <div class="card__header">
+                    <img loading="lazy" src="assets/point.svg" alt="Точка" class="card__header-point">
+                    <h2 class="card__header-header">Процесс напыления</h2>
+                </div>
+                <div class="video-area">
+                    <div class="video-card">
+                        <video preload="metadata" class="video" poster="assets/video1.webp" src="assets/videos/video_2025-01-11_23-14-18.mp4" controls muted></video>
+                        <h3 class="video-name">Демонстрация процесса плазменного напыления</h3>
+                    </div>
+                    <div class="video-card">
+                        <video preload="metadata" class="video" poster="assets/video2.webp" src="assets/videos/video1.mp4" controls muted></video>
+                        <h3 class="video-name">Демонстрация HVOF напыления</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="container">
+            <div class="card">
+                <div class="card__header">
+                    <img loading="lazy" src="assets/point.svg" alt="Точка" class="card__header-point">
+                    <h2 class="card__header-header">Виды покрытий</h2>
+                </div>
+                <div class="services-card__content">
+                    <div class="services-card__content-card">
+                        <picture>
+                            <source media="(max-width: 599px)" srcset="assets/image1_mob.webp">
+                            <source media="(min-width: 600px)" srcset="assets/image1.webp">
+                            <img src="assets/image1.webp" alt="Износостойкое покрытие" class="services-card__content-card__image" loading="lazy">
+                        </picture>
+                        <button class="services-card__content-card__button" id="modal-wear-resistant-btn" type="button">
+                            <span class="services-card__content-card__button-text">Износостойкое</span>
+                            <span class="services-card__content-card__button-button"><img loading="lazy" alt="Подробнее" src="assets/chevron-right.png"></span>
+                        </button>
+                    </div>
+                    <div class="services-card__content-card">
+                        <picture>
+                            <source media="(max-width: 599px)" srcset="assets/image2_mob.webp">
+                            <source media="(min-width: 600px)" srcset="assets/image2.webp">
+                            <img src="assets/image2.webp" alt="Термобарьерное покрытие" class="services-card__content-card__image" loading="lazy">
+                        </picture>
+                        <button id="modal-thermal-barrier-btn" class="services-card__content-card__button" type="button">
+                            <span class="services-card__content-card__button-text">Термобарьерное</span>
+                            <span class="services-card__content-card__button-button"><img loading="lazy" alt="Подробнее" src="assets/chevron-right.png"></span>
+                        </button>
+                    </div>
+                    <div class="services-card__content-card">
+                        <picture>
+                            <source media="(max-width: 599px)" srcset="assets/image3_mob.webp">
+                            <source media="(min-width: 600px)" srcset="assets/image3.webp">
+                            <img src="assets/image3.webp" alt="Антифрикционное покрытие" class="services-card__content-card__image" loading="lazy">
+                        </picture>
+                        <button class="services-card__content-card__button" id="modal-antifriction-btn" type="button">
+                            <span class="services-card__content-card__button-text">Антифрикционное</span>
+                            <span class="services-card__content-card__button-button"><img loading="lazy" alt="Подробнее" src="assets/chevron-right.png"></span>
+                        </button>
+                    </div>
+                    <div class="services-card__content-card">
+                        <picture>
+                            <source media="(max-width: 599px)" srcset="assets/image4_mob.webp">
+                            <source media="(min-width: 600px)" srcset="assets/image4.webp">
+                            <img src="assets/image4.webp" alt="Жаростойкое покрытие" class="services-card__content-card__image" loading="lazy">
+                        </picture>
+                        <button id="modal-heat-resistant-btn" class="services-card__content-card__button" type="button">
+                            <span class="services-card__content-card__button-text">Жаростойкое</span>
+                            <span class="services-card__content-card__button-button"><img loading="lazy" alt="Подробнее" src="assets/chevron-right.png"></span>
+                        </button>
+                    </div>
+                    <div class="services-card__content-card">
+                        <picture>
+                            <source media="(max-width: 599px)" srcset="assets/image5_mob.webp">
+                            <source media="(min-width: 600px)" srcset="assets/image5.webp">
+                            <img src="assets/image5.webp" alt="Коррозионностойкое покрытие" class="services-card__content-card__image" loading="lazy">
+                        </picture>
+                        <button id="modal-corrosion-resistant-btn" class="services-card__content-card__button" type="button">
+                            <span class="services-card__content-card__button-text">Коррозионностойкое</span>
+                            <span class="services-card__content-card__button-button"><img loading="lazy" alt="Подробнее" src="assets/chevron-right.png"></span>
+                        </button>
+                    </div>
+                    <div class="services-card__content-card">
+                        <picture>
+                            <source media="(max-width: 599px)" srcset="assets/image6_mob.webp">
+                            <source media="(min-width: 600px)" srcset="assets/image6.webp">
+                            <img src="assets/image6.webp" alt="Электропроводящее покрытие" class="services-card__content-card__image" loading="lazy">
+                        </picture>
+                        <button class="services-card__content-card__button" id="modal-electrically-conductive-btn" type="button">
+                            <span class="services-card__content-card__button-text">Электропроводящее</span>
+                            <span class="services-card__content-card__button-button"><img loading="lazy" alt="Подробнее" src="assets/chevron-right.png"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="description" id="description">
+        <div class="container">
+            <div class="card">
+                <div class="card__header">
+                    <img loading="lazy" src="assets/point.svg" alt="Точка" class="card__header-point">
+                    <h2 class="card__header-header">Почему именно <span>мы</span>?</h2>
+                </div>
+                <div class="description-card__content">
+                    <div class="desciption-card__content-column">
+                        <div class="description-card__content-card">
+                            <h3 class="description-card__content-card__header">Качество работ</h3>
+                            <p class="description-card__content-card__text">Современное оборудование для термического напыления и широкая приборная база контроля покрытий позволяют гарантировать высокое качество работ.</p>
+                        </div>
+                        <div class="description-card__content-card">
+                            <h3 class="description-card__content-card__header">Скорость</h3>
+                            <p class="description-card__content-card__text">Слаженная команда и работа без посредников обеспечивают быструю отработку заказов.</p>
+                        </div>
+                    </div>
+                    <div class="desciption-card__content-column">
+                        <div class="description-card__content-card">
+                            <h3 class="description-card__content-card__header">Команда специалистов</h3>
+                            <p class="description-card__content-card__text">Наши сотрудники — дипломированные специалисты в области материаловедения, химии твердого тела, металлургии и инженерии поверхности.</p>
+                        </div>
+                        <span class="circle-image">
+                            <img loading="lazy" src="assets/plasma-image-inherit.webp" class="description-card__content-card__image" alt="Плазменное напыление процесс">
+                        </span>
+                    </div>
+                    <div class="desciption-card__content-column">
+                        <div class="description-card__content-card">
+                            <h3 class="description-card__content-card__header">Материалы</h3>
+                            <p class="description-card__content-card__text">Для нанесения покрытий мы используем материалы только от проверенных поставщиков.</p>
+                        </div>
+                        <div class="description-card__content-card">
+                            <h3 class="description-card__content-card__header">Гарантия</h3>
+                            <p class="description-card__content-card__text">На каждое покрытие мы даем паспорт и гарантийные обязательства.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="statistics-card">
+                <div class="statistics-card__column"><div class="statistics-card__column-header"><h2>10+</h2></div><span class="statistics-card__column-text">компаний работают с нами</span></div>
+                <div class="statistics-card__column"><div class="statistics-card__column-header"><h2>600+</h2></div><span class="statistics-card__column-text">деталей покрыто</span></div>
+                <div class="statistics-card__column"><div class="statistics-card__column-header"><h2>35+</h2></div><span class="statistics-card__column-text">проектов завершено</span></div>
+                <img loading="lazy" alt="Термическое напыление на металле" src="assets/thermal_spray_on_a_metal.webp" class="statistics-card__image">
+            </div>
+        </div>
+    </section>
+
+    <section class="examples" id="examples">
+        <div class="container">
+            <div class="card">
+                <div class="card__header">
+                    <img loading="lazy" src="assets/point.svg" alt="Точка" class="card__header-point examples-point">
+                    <h2 class="card__header-header examples-header">Примеры работ по восстановлению и напылению</h2>
+                    <div class="btt-container">
+                        <button class="bttn-scroll-prev" onclick="previousSlide()" type="button" disabled>
+                            <img loading="lazy" src="assets/sliderbutton.svg" alt="Предыдущий слайд" class="left-button">
+                        </button>
+                        <button class="bttn-scroll-next" onclick="nextSlide()" type="button">
+                            <img loading="lazy" src="assets/sliderbutton.svg" alt="Следующий слайд" class="right-button">
+                        </button>
+                    </div>
+                </div>
+                <div class="examples-card__content">
+                    <div class="examples-card__content-left" style="display: flex;">
+                        <div class="slider-container">
+                            <div class="slider-image before"><img loading="lazy" src="assets/before.webp" alt="Деталь до восстановления напылением" class="before__image"></div>
+                            <div class="slider-image after"><img loading="lazy" src="assets/after.webp" alt="Деталь после восстановления напылением" class="after__image"></div>
+                            <div class="slider-handle"></div>
+                        </div>
+                        <span class="examples-card__content-header">Износостойкое покрытие для доменных печей</span>
+                        <p class="examples-card__content-text">Нанесение износостойкого, жаростойкого и термобарьерного композитного покрытия на фурмы доменных печей для компании «НЛМК». Увеличение ресурса деталей в 2,5 раза.</p>
+                    </div>
+                    <div class="examples-card__content-right" style="width: 32%;">
+                        <div class="examples-card__content-right__item" style="display: flex;"><div class="img-cont"><img loading="lazy" src="assets/example1.webp" alt="Электропроводящее Zn покрытие на изоляторах" class="slider-img"></div><span class="examples-card__content-header">Электропроводящее покрытие</span><p class="examples-card__content-text">Нанесение электропроводящего Zn покрытия на изоляторы для теста на пробой.</p></div>
+                        <div class="examples-card__content-right__item" style="display: none;"><div class="img-cont"><img loading="lazy" src="assets/example2.webp" alt="Антифрикционное покрытие на основе бронзы" class="slider-img"></div><span class="examples-card__content-header">Антифрикционное покрытие</span><p class="examples-card__content-text">Нанесение антифрикционного покрытия на основе бронзы на узлы деталей машин для снижения трения.</p></div>
+                        <div class="examples-card__content-right__item" style="display: none;"><div class="img-cont"><img loading="lazy" src="assets/example3.webp" alt="Износостойкое покрытие из оксида хрома" class="slider-img"></div><span class="examples-card__content-header">Износостойкое покрытие</span><p class="examples-card__content-text">Нанесение износостойкого покрытия на основе оксида хрома под уплотнение.</p></div>
+                        <div class="examples-card__content-right__item" style="display: none;"><div class="img-cont"><img loading="lazy" src="assets/example4.webp" alt="Износостойкое покрытие из твердого сплава" class="slider-img"></div><span class="examples-card__content-header">Износостойкое покрытие</span><p class="examples-card__content-text">Нанесение износостойкого покрытия на основе твердого сплава для защиты от абразивного износа.</p></div>
+                        <div class="examples-card__content-right__item" style="display: none;"><div class="img-cont"><img loading="lazy" src="assets/example5.webp" alt="Упрочнение детали твердым сплавом" class="slider-img"></div><span class="examples-card__content-header">Упрочнение детали</span><p class="examples-card__content-text">Нанесение износостойкого покрытия на основе твердого сплава для упрочнения поверхности.</p></div>
+                        <div class="examples-card__content-right__item" style="display: none;"><div class="img-cont"><img loading="lazy" src="assets/example6.webp" alt="Антифрикционное покрытие для узлов машин" class="slider-img"></div><span class="examples-card__content-header">Антифрикционное покрытие</span><p class="examples-card__content-text">Нанесение антифрикционного покрытия на основе бронзы для снижения износа пар скольжения.</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="price" id="price">
+        <div class="container">
+            <div class="card">
+                <div class="card__header">
+                    <img loading="lazy" src="assets/point.svg" alt="Точка" class="card__header-point">
+                    <h2 class="card__header-header">Как формируется <span>цена</span> напыления?</h2>
+                </div>
+                <div class="card__text">Цена зависит от нескольких факторов:</div>
+                <div class="price-card__content">
+                    <div class="price-image-container"><div class="price-card__content-image pr-img-1"><h3 class="price-card-header">Толщина покрытия</h3><p class="price-card-description">Толщина покрытия может варьироваться от 0,2 мм до 2,5 мм.</p></div></div>
+                    <div class="price-image-container"><div class="price-card__content-image pr-img-2"><h3 class="price-card-header">Площадь поверхности</h3><p class="price-card-description">Размер детали может достигать до 1700 мм в длину и до 600 мм в диаметре. Цена рассчитывается за см²</p></div></div>
+                    <div class="price-image-container"><div class="price-card__content-image pr-img-3"><h3 class="price-card-header">Геометрия детали</h3><p class="price-card-description">В зависимости от формы, наличия пазов и углублений внешней или внутренней поверхности под напыление стоимость может меняться</p></div></div>
+                    <div class="price-image-container"><div class="price-card__content-image pr-img-4"><h3 class="price-card-header">Вид покрытия</h3><p class="price-card-description">Исходя из задачи и требований к покрытию, стоимость материалов составляет от 1 000 ₽ до 20 000 ₽ за 1 кг</p></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contacts" id="contacts">
+        <div class="container">
+            <div class="card">
+                <div class="card__header">
+                    <img loading="lazy" src="assets/point.svg" alt="Точка" class="card__header-point">
+                    <h2 class="card__header-header">Наши <span>контакты</span></h2>
+                </div>
+                <div class="contacts-card__info">
+                    <div class="contacts-card__info-item"><span class="contacts-card__info-item__label">Телефон для заявок</span><span class="contacts-card__info-item__content">+7 (992) 014 38 77</span></div>
+                    <div class="contacts-card__info-item"><span class="contacts-card__info-item__label">Электронная почта</span><span class="contacts-card__info-item__content">plasmadynamics@yandex.ru</span></div>
+                    <div class="contacts-card__info-item"><span class="contacts-card__info-item__label">Адрес производства</span><span class="contacts-card__info-item__content">Россия, Свердловская область, Екатеринбург</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="map-section">
+        <div class="container">
+            <div class="card__header">
+                <h2 class="hidden">Где мы?</h2>
+            </div>
+            <div class="map" id="yandex-map-container"></div>
+        </div>
+    </section>
+</main>
+
+<footer class="main-footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-content__credentials">
+                <img loading="lazy" src="assets/footer-logo.png" alt="Фонд содействия инновациям" class="footer-content__credentials-photo">
+                <div class="footer-content__credentials-text">
+                    <span>Проект создан в рамках федерального проекта</span>
+                    <span>«Платформа университетского</span>
+                    <span>технологического предпринимательства»</span>
+                </div>
+            </div>
+            <div class="footer-content__info">
+                <div class="footer-content__info-contacts">
+                    <h2 class="footer-content__info-contacts__header">Контакты</h2>
+                    <ul class="footer-content__info-contacts__list">
+                        <li>Свердловская область, Екатеринбург</li>
+                        <li>+7 992 014-38-77</li>
+                        <li>plasmadynamics@yandex.ru</li>
+                    </ul>
+                </div>
+                <div class="footer-content__info-nav">
+                    <h2 class="footer-content__info-nav__header">Карта сайта</h2>
+                    <nav>
+                        <ul class="footer-content__info-nav-list">
+                            <li><a class="footer-content__info-nav-link" href="#main">Главная</a></li>
+                            <li><a class="footer-content__info-nav-link" href="#about">О нас</a></li>
+                            <li><a class="footer-content__info-nav-link" href="#services">Услуги</a></li>
+                            <li><a class="footer-content__info-nav-link" href="#examples">Примеры</a></li>
+                            <li><a class="footer-content__info-nav-link" href="#price">Стоимость</a></li>
+                            <li><a class="footer-content__info-nav-link" href="#contacts">Контакты</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+        <div class="footer-logo">
+            <h2 class="footer-logo__header">Plasma Dynamics</h2>
+            <div class="footer-logo__text">
+                <span>Товарный знак © 2026 Plasma Dynamics</span>
+                <span>Авторское право сохранено.</span>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="scripts/sidebar.js"></script>
+<script src="scripts/scroll.js"></script>
+<script src="scripts/slider.js"></script>
+<script src="scripts/before-after.js"></script>
+<script src="scripts/modals.js"></script>
+<script>
+    function loadYandexMap() {
+        const container = document.getElementById('yandex-map-container');
+        if (!container || container.querySelector('iframe')) return;
+        const iframe = document.createElement('iframe');
+        iframe.title = 'yamap';
+        iframe.src = 'https://yandex.ru/map-widget/v1/?lang=ru_RU&scroll=false&source=constructor-api&um=constructor%3A3d64fca7c17b829e1222b9472bea7dd18a99b9facba5802d3c103b2662629a62';
+        iframe.setAttribute('frameborder', '0');
+        iframe.allowFullscreen = true;
+        iframe.style.width = '100%';
+        iframe.style.height = '100%';
+        iframe.style.display = 'block';
+        container.appendChild(iframe);
+    }
+    const mapEl = document.getElementById('yandex-map-container');
+    if (mapEl && 'IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+            if (entries[0].isIntersecting) {
+                loadYandexMap();
+                observer.disconnect();
+            }
+        }, { threshold: 0.1 });
+        observer.observe(mapEl);
+    }
+</script>
+</body>
+</html>
